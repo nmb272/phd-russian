@@ -1,0 +1,19 @@
+{
+  "name": "考博俄语全能工作台 · SlovoLab",
+  "short_name": "考博俄语台",
+  "description": "考博俄语第一外语全能工作台：精读、词根树、复习、完形、双向翻译、写作与模考",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f3eb",
+  "theme_color": "#7c1d24",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
